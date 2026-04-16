@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you cite this work, please cite the Zenodo record of record."
+type: article
+title: "Boundary-Conditioned Failure Regimes in Instruction-Tuned Language Models: Post-Training Binding and Preference-Optimization Leakage"
+authors:
+  - family-names: Zenteno
+    given-names: Christian
+    affiliation: "Kinetics Labs"
+    orcid: "https://orcid.org/0009-0000-6093-7899"
+date-released: 2026-04-14
+doi: 10.5281/zenodo.19572217
+url: "https://doi.org/10.5281/zenodo.19572217"
+repository-artifact: "https://doi.org/10.5281/zenodo.19572217"
+license: CC-BY-4.0
+keywords:
+  - instruction-tuned language models
+  - boundary conditioning
+  - post-training
+  - preference optimization
+  - open-weight LLMs
+  - empirical evaluation

@@ -1,0 +1,33 @@
+Rights notice for this repository
+==================================
+
+Text and documentation in this repository
+-----------------------------------------
+
+The README, CITATION.cff, and all documentation under docs/ are released
+under the Creative Commons Attribution 4.0 International License (CC BY 4.0):
+
+  https://creativecommons.org/licenses/by/4.0/
+
+You are free to share and adapt this material, provided appropriate attribution
+is given (the paper's Zenodo DOI 10.5281/zenodo.19572217, author Christian
+Zenteno).
+
+Non-grant
+---------
+
+This repository does NOT include, and does NOT grant any license to:
+
+  - the benchmark battery or its prompts;
+  - the scoring rubric or classing logic;
+  - the evaluation harness, run commands, or decode settings;
+  - per-prompt receipts, raw model outputs, or manifest files describing
+    the private test surface; or
+  - any code enabling a third party to test their own model against the
+    same battery or to reconstruct a comparable evaluator.
+
+Those materials are intentionally withheld. No permissive license for runnable
+benchmark or evaluation machinery is granted here.
+
+The paper on Zenodo is the canonical citable artifact and carries its own
+license as set on the Zenodo record.
